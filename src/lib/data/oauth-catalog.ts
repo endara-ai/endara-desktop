@@ -275,5 +275,18 @@ export const oauthCatalog: OAuthCatalogEntry[] = [
     ema_supported: true,
     notes: 'Database, docs, and project management for your Supabase org',
   },
+  {
+    id: 'vercel',
+    name: 'Vercel',
+    description: 'Deployments, projects, and platform tools',
+    icon: '<svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 3L18 17H2L10 3z"/></svg>',
+    category: 'developer',
+    url: 'https://mcp.vercel.com',
+    defaultScopes: [],
+    supportsDiscovery: true,
+    supportsDcr: true,
+    ema_supported: true,
+    notes: 'Deployments, logs, projects, and docs via Vercel Remote MCP',
+  },
 ];
 

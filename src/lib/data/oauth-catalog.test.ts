@@ -2,8 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { oauthCatalog } from './oauth-catalog';
 
 describe('oauthCatalog', () => {
-  it('should have exactly 14 entries', () => {
-    expect(oauthCatalog).toHaveLength(14);
+  it('should have exactly 15 entries', () => {
+    expect(oauthCatalog).toHaveLength(15);
   });
 
   it('should include the Gmail entry with curated scopes', () => {
@@ -121,12 +121,24 @@ describe('oauthCatalog', () => {
     expect(atlassian!.defaultScopes).toEqual([]);
   });
 
+  it('should have the correct Vercel entry', () => {
+    const vercel = oauthCatalog.find((entry) => entry.id === 'vercel');
+    expect(vercel).toBeDefined();
+    expect(vercel!.url).toBe('https://mcp.vercel.com');
+    expect(vercel!.category).toBe('developer');
+    expect(vercel!.defaultScopes).toEqual([]);
+    expect(vercel!.supportsDiscovery).toBe(true);
+    expect(vercel!.supportsDcr).toBe(true);
+    expect(vercel!.ema_supported).toBe(true);
+  });
+
   it('should include the EMA provider entries with their official remote MCP URLs', () => {
     const expectedUrls: Record<string, string> = {
       asana: 'https://mcp.asana.com/v2/mcp',
       canva: 'https://mcp.canva.com/mcp',
       granola: 'https://mcp.granola.ai/mcp',
       supabase: 'https://mcp.supabase.com/mcp',
+      vercel: 'https://mcp.vercel.com',
     };
     for (const [id, url] of Object.entries(expectedUrls)) {
       const entry = oauthCatalog.find((e) => e.id === id);
@@ -144,6 +156,7 @@ describe('oauthCatalog', () => {
       'linear',
       'slack',
       'supabase',
+      'vercel',
     ].sort();
     const flagged = oauthCatalog
       .filter((e) => e.ema_supported === true)
