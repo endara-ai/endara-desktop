@@ -1,35 +1,35 @@
 {
-  "version": "0.1.16-rc.1",
+  "version": "0.1.16-rc.2",
   "notes": "",
-  "pub_date": "2026-12-17T08:46:30.926Z",
+  "pub_date": "2026-12-17T13:40:29.682Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUtRd2dhM2N5WjRiWWp5UWpGSEJ4citIbFRDRHozMmN4MVJKNEh3aFFEcG5BNFlpMU9VRlQ5dnJwSjIyU0hScTdOMjl2TUNoYU5FZnZLWmRhOTVyMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MDc1CWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjFfYW1kNjQuQXBwSW1hZ2UKYWZnQmdaRGFma3RzVjMzRDM4djNZWVYwdlQrWm9yNzRUZ0xQQzJ3Ym90b01teEFnbUM4OFY5QkpneE45MjZhckFCY3hGRHJLdmxtNkJCbG4yYStUQWc9PQo=",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_0.1.16-rc.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUc3RElQaVdOTlpKQ2QyZUViYkVFdWVBb3hqcTlTRmpBMk81T3ZLTlVCMWtxMFRTdHdTWlBrazZTRTBEc2dtay84eHZJa1FZS1h5ZGZaSEx5YUUveXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0NzUwCWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjJfYW1kNjQuQXBwSW1hZ2UKajQ2Z3kvNE1xRThtVG1ZNnRHVlVuQ2NEdURqNU5IWkpsYW5VSnVHOUp6VlRsc1JlelhsUXpNMHhaQXQ4czRqeU1zMlZ6TmhsamVucXdhdkdGYlJFQ1E9PQo=",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_0.1.16-rc.2_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUtRd2dhM2N5WjRiWWp5UWpGSEJ4citIbFRDRHozMmN4MVJKNEh3aFFEcG5BNFlpMU9VRlQ5dnJwSjIyU0hScTdOMjl2TUNoYU5FZnZLWmRhOTVyMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MDc1CWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjFfYW1kNjQuQXBwSW1hZ2UKYWZnQmdaRGFma3RzVjMzRDM4djNZWVYwdlQrWm9yNzRUZ0xQQzJ3Ym90b01teEFnbUM4OFY5QkpneE45MjZhckFCY3hGRHJLdmxtNkJCbG4yYStUQWc9PQo=",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_0.1.16-rc.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUc3RElQaVdOTlpKQ2QyZUViYkVFdWVBb3hqcTlTRmpBMk81T3ZLTlVCMWtxMFRTdHdTWlBrazZTRTBEc2dtay84eHZJa1FZS1h5ZGZaSEx5YUUveXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0NzUwCWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjJfYW1kNjQuQXBwSW1hZ2UKajQ2Z3kvNE1xRThtVG1ZNnRHVlVuQ2NEdURqNU5IWkpsYW5VSnVHOUp6VlRsc1JlelhsUXpNMHhaQXQ4czRqeU1zMlZ6TmhsamVucXdhdkdGYlJFQ1E9PQo=",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_0.1.16-rc.2_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUQrZ2szOXJNZlYwN1E3eUhIVmtlcWpndDRSZU9HZCtVaE5FMFplcEYrbm96SGNKWGZEZ2J3ZENucUpmMmhXa1FRT2FzRXNBdnNyRkpPVjE1b01VRlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MDc1CWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjFfYW1kNjQuZGViCkdLQ1NRYjNITVltckhINEtIN2NHN05pSGt2RHRkc0E0dTBaSktJaHpyUjdoTzFnUk8xaFFnOFFpZUR5QXU4ZFhaak5sRzBtcTlPUkdLSFIrd0NYcUNBPT0K",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_0.1.16-rc.1_amd64.deb"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaURFK05ZRXY1YXBNV1FwbkQzSEg0RnNyR1BNMk12STFXcVFZUi9iaUlEc1F2ZFRpejNxaHl0UW4rR012NUROVTRqb3VrLzc2TnFvbFUyZ3cxTzZySWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MTUwCWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjFfeDY0LXNldHVwLmV4ZQpYU04yY3prdE1OdTRqVzF2LzNaOVdjSEpEQmNzVzVCejVhazJJbFdTVlBPKzViNjZrT010RHU0TzV0OTFkeWhYelB6QnZMYmg1KzZhbEFWb1JwUVRDQT09Cg==",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_0.1.16-rc.1_x64-setup.exe"
-    },
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaURFK05ZRXY1YXBNV1FwbkQzSEg0RnNyR1BNMk12STFXcVFZUi9iaUlEc1F2ZFRpejNxaHl0UW4rR012NUROVTRqb3VrLzc2TnFvbFUyZ3cxTzZySWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MTUwCWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjFfeDY0LXNldHVwLmV4ZQpYU04yY3prdE1OdTRqVzF2LzNaOVdjSEpEQmNzVzVCejVhazJJbFdTVlBPKzViNjZrT010RHU0TzV0OTFkeWhYelB6QnZMYmg1KzZhbEFWb1JwUVRDQT09Cg==",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_0.1.16-rc.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUhQNmV1QzRzOXl3RXBIcS9YeGRhaVdxT3FlSzlncWRPNzU2LzBFb2pHdkpUbFV1UFVYay9mVVFHQlk2VDREOEdwZi9SL1lCS3NFdXRoZEhNUllodkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0NzUwCWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjJfYW1kNjQuZGViClZlVnZXcXN0bnRWUk50QVNWMFAwUkVnM2Jjc2lvSGt0VHBBQTRhejN6dmpoZXRDR0UrdGFQckNHRE1mbDJtZzdOdzZQU2N4aVBFeGl5aEJLV29MWURRPT0K",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_0.1.16-rc.2_amd64.deb"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaVB6TUZ2U2UxejVTcC9QQnl5RFlyeVlRRnZRZk1wYXgyVmIvK3p1aFFVeEIwUWlzLzBhNllJMjB3bHNFMDQvTHFEc2g1K25LVU5LYVBmeWc3MTdONHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MTg1CWZpbGU6RW5kYXJhIERlc2t0b3AuYXBwLnRhci5negowbERoRjFzL0NHbTdlU0xwNm1RUXRTNkZvVktMN012VXFxdUs2amxVTEduRVVOa1VVSWJiRnhsZlJTTEZTT2FhSGlWNkxkeFNJdUVTa0JHbTdCMURBUT09Cg==",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaU4vSDRWazI1ejRTSXpTbWFKdlJKRTdrUjNHTHE4VHhmMXJwaFhGbHA0aGkwRHZYSWZlN1kwa3UwdFgxSHF0c3AzYnNPSlJ5V215Qjlxd05iNXJ0V3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0NzY4CWZpbGU6RW5kYXJhIERlc2t0b3AuYXBwLnRhci5negpYMno5YldtWG9XRW9qbU1RVVRuRkl3QXdXc09qWmFvQkM3bG9SMlF1eUJNNFpZeUhlMmx1MHIyRlZhd1FvVHhDUUFjemJCRk5HeFRsS1RxMmg1SnJDZz09Cg==",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaVB6TUZ2U2UxejVTcC9QQnl5RFlyeVlRRnZRZk1wYXgyVmIvK3p1aFFVeEIwUWlzLzBhNllJMjB3bHNFMDQvTHFEc2g1K25LVU5LYVBmeWc3MTdONHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MTg1CWZpbGU6RW5kYXJhIERlc2t0b3AuYXBwLnRhci5negowbERoRjFzL0NHbTdlU0xwNm1RUXRTNkZvVktMN012VXFxdUs2amxVTEduRVVOa1VVSWJiRnhsZlJTTEZTT2FhSGlWNkxkeFNJdUVTa0JHbTdCMURBUT09Cg==",
-      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.1/Endara.Desktop_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaU4vSDRWazI1ejRTSXpTbWFKdlJKRTdrUjNHTHE4VHhmMXJwaFhGbHA0aGkwRHZYSWZlN1kwa3UwdFgxSHF0c3AzYnNPSlJ5V215Qjlxd05iNXJ0V3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0NzY4CWZpbGU6RW5kYXJhIERlc2t0b3AuYXBwLnRhci5negpYMno5YldtWG9XRW9qbU1RVVRuRkl3QXdXc09qWmFvQkM3bG9SMlF1eUJNNFpZeUhlMmx1MHIyRlZhd1FvVHhDUUFjemJCRk5HeFRsS1RxMmg1SnJDZz09Cg==",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUdjU2R0Z2h5N0ovQXlpMmRHVzc2d3ZFdDZmVFNReXBqemFuUy9xQUs0ZnZTL2xOSEZoaDZlazhZSXFiRkc2cFNRa2lHUzlQeXhYS0JWdEkxL3BOeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0ODI2CWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjJfeDY0LXNldHVwLmV4ZQpseGlydS8xMitPd1dWSDJZTGdBU05pcGRpejZPOVBiYjgveDN2cmlCOW81aGFUckNPSlNOZGp1VmxBdnFSV3lDa1ZUb0lFMjV2L0IvSkFzUTUwRU1EQT09Cg==",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_0.1.16-rc.2_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVFQyM1pTLzJkaUdjU2R0Z2h5N0ovQXlpMmRHVzc2d3ZFdDZmVFNReXBqemFuUy9xQUs0ZnZTL2xOSEZoaDZlazhZSXFiRkc2cFNRa2lHUzlQeXhYS0JWdEkxL3BOeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0ODI2CWZpbGU6RW5kYXJhIERlc2t0b3BfMC4xLjE2LXJjLjJfeDY0LXNldHVwLmV4ZQpseGlydS8xMitPd1dWSDJZTGdBU05pcGRpejZPOVBiYjgveDN2cmlCOW81aGFUckNPSlNOZGp1VmxBdnFSV3lDa1ZUb0lFMjV2L0IvSkFzUTUwRU1EQT09Cg==",
+      "url": "https://github.com/endara-ai/endara-desktop/releases/download/v0.1.16-rc.2/Endara.Desktop_0.1.16-rc.2_x64-setup.exe"
     }
   }
 }
